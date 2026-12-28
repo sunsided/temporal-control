@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.3](https://github.com/sunsided/temporal-control/compare/v0.1.2...v0.1.3) - 2026-12-28
+
+### Changed
+
+- Update the rust-toolchain action pin ([#14](https://github.com/sunsided/temporal-control/pull/14))
+- Update the rust-toolchain action pin
+- Point the homepage to planningandsearch.rs
+
 ## [0.1.2](https://github.com/sunsided/temporal-control/compare/v0.1.1...v0.1.2) - 2026-11-28
 
 ### Changed
